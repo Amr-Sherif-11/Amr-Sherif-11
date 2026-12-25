@@ -14,6 +14,15 @@ Lessons, books, exams and subscriptions, with an admin panel to manage the conte
 
 ### [Portfolio](https://amr-sherif-11.github.io/portfolio/) - hand-written HTML, CSS and JavaScript.
 
+## Security tooling
+
+Defensive tools I wrote and tested on my own systems. Python, standard library only, MIT licensed, each one with a real sample run in its README.
+
+- **[loghawk](https://github.com/Amr-Sherif-11/loghawk)** - reads Apache and Nginx access logs and flags attack probes: SQL injection, path traversal, Log4Shell, scanner user agents, brute force and directory enumeration.
+- **[secretscout](https://github.com/Amr-Sherif-11/secretscout)** - finds hard-coded API keys, tokens and private keys in a source tree, masks them in the report, and exits non-zero so CI stops the commit.
+- **[headeraudit](https://github.com/Amr-Sherif-11/headeraudit)** - one GET request, then a pass/warn/fail report on security headers, cookie flags and TLS, scored out of 100.
+- **[iocsift](https://github.com/Amr-Sherif-11/iocsift)** - extracts and defangs indicators of compromise (IPs, domains, URLs, hashes, CVEs) from incident notes.
+
 ## Tools I work with
 TypeScript, JavaScript, Next.js, React, Supabase (Postgres), HTML/CSS, Python, C++, Git
 
